@@ -1,0 +1,57 @@
+{
+  "repeats": 300,
+  "bootstrap_reps": 450,
+  "seed_start": 51000,
+  "scenarios": {
+    "mix_reversal": {
+      "holds": 0,
+      "raw_oracle": 0.036300000000000006,
+      "mean_raw": 0.03617266666666667,
+      "standard_oracle": -0.011099999999999999,
+      "mean_standard": -0.011089660493827161,
+      "raw_rmse_to_fixed_target": 0.04739531059784994,
+      "standardized_rmse": 0.0027913040676827844,
+      "coverage": 0.9733333333333334,
+      "reversal": 1.0,
+      "raw_positive": 1.0,
+      "standard_positive": 0.0,
+      "mean_rate_component": -0.017081635802469138,
+      "mean_mix_component": 0.05325430246913581
+    },
+    "control_deterioration": {
+      "holds": 0,
+      "raw_oracle": 0.013875000000000005,
+      "mean_raw": 0.014033333333333333,
+      "standard_oracle": 0.013875,
+      "mean_standard": 0.014033333333333333,
+      "raw_rmse_to_fixed_target": 0.0030763655504507264,
+      "standardized_rmse": 0.0030763655504507264,
+      "coverage": 0.96,
+      "reversal": 0.0,
+      "raw_positive": 1.0,
+      "standard_positive": 1.0,
+      "mean_rate_component": 0.014033333333333333,
+      "mean_mix_component": 0.0
+    },
+    "mix_only": {
+      "holds": 0,
+      "raw_oracle": 0.059250000000000004,
+      "mean_raw": 0.059131666666666666,
+      "standard_oracle": 0.0,
+      "mean_standard": 3.309999999999986e-05,
+      "raw_rmse_to_fixed_target": 0.05924200902512788,
+      "standardized_rmse": 0.003007673556382902,
+      "coverage": 0.97,
+      "reversal": 0.5066666666666667,
+      "raw_positive": 1.0,
+      "standard_positive": 0.49333333333333335,
+      "mean_rate_component": -4.0755555555555646e-05,
+      "mean_mix_component": 0.059172422222222236
+    },
+    "missing_segment": {
+      "holds": 300,
+      "raw_oracle": 0.005699999999999997,
+      "mean_raw": 0.005902999999999999
+    }
+  }
+}
